@@ -1,8 +1,39 @@
 {
-  "cash_usdt": 18.733671678183686,
-  "positions": {},
+  "cash_usdt": 13.11357017472858,
+  "positions": {
+    "UNIUSDT": {
+      "source": "CORE",
+      "entry_price": 4.292,
+      "qty": 0.654063537040034,
+      "cost_usdt": 2.810050751727553,
+      "entry_fee_usdt": 0.002810050751727553,
+      "peak_price": 4.292,
+      "entry_score": 6.933380087789143,
+      "opened_at": "2026-12-23T17:39:02.203203+00:00",
+      "stop_pct": 0.0045,
+      "take_profit_pct": 0.01,
+      "trailing_trigger_pct": 0.0075,
+      "trailing_distance_pct": 0.0035,
+      "breakeven_trigger_pct": 0.0065
+    },
+    "LDOUSDT": {
+      "source": "CORE",
+      "entry_price": 0.2015,
+      "qty": 13.931715637597149,
+      "cost_usdt": 2.810050751727553,
+      "entry_fee_usdt": 0.002810050751727553,
+      "peak_price": 0.2015,
+      "entry_score": 6.903395119891552,
+      "opened_at": "2026-12-23T17:39:02.203357+00:00",
+      "stop_pct": 0.005147110953562566,
+      "take_profit_pct": 0.01,
+      "trailing_trigger_pct": 0.0075,
+      "trailing_distance_pct": 0.0035,
+      "breakeven_trigger_pct": 0.0065
+    }
+  },
   "realized_pnl_usdt": -1.266328321816327,
-  "total_fees_usdt": 1.8776363263887872,
+  "total_fees_usdt": 1.8832564278922421,
   "wins": 111,
   "losses": 198,
   "loss_streak": 3,
