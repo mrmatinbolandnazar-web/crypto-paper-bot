@@ -1,5 +1,5 @@
 {
-  "cash_usdt": 11.237983005947353,
+  "cash_usdt": 7.490562487558911,
   "positions": {
     "LTCUSDT": {
       "source": "CORE",
@@ -22,9 +22,24 @@
       "qty": 29.374005816173216,
       "cost_usdt": 3.745994335315784,
       "entry_fee_usdt": 0.003745994335315784,
-      "peak_price": 0.1274,
+      "peak_price": 0.1282,
       "entry_score": 6.200000000000001,
       "opened_at": "2026-12-26T14:04:38.892230+00:00",
+      "stop_pct": 0.0045,
+      "take_profit_pct": 0.01,
+      "trailing_trigger_pct": 0.0075,
+      "trailing_distance_pct": 0.0035,
+      "breakeven_trigger_pct": 0.0065
+    },
+    "ENAUSDT": {
+      "source": "CORE",
+      "entry_price": 0.1296,
+      "qty": 28.886366495910902,
+      "cost_usdt": 3.747420518388441,
+      "entry_fee_usdt": 0.003747420518388441,
+      "peak_price": 0.1296,
+      "entry_score": 6.261744732632062,
+      "opened_at": "2026-12-26T18:48:21.601078+00:00",
       "stop_pct": 0.0045,
       "take_profit_pct": 0.01,
       "trailing_trigger_pct": 0.0075,
@@ -33,7 +48,7 @@
     }
   },
   "realized_pnl_usdt": -1.2700283234210994,
-  "total_fees_usdt": 1.950065628797309,
+  "total_fees_usdt": 1.9538130493156975,
   "wins": 115,
   "losses": 204,
   "loss_streak": 3,
